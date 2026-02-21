@@ -443,7 +443,7 @@ TextLabel.Position = UDim2.new(0.463312358, 0, 0.0495000407, 0)
 TextLabel.Size = UDim2.new(0.926624715, 0, 0.0990000814, 0)
 TextLabel.ZIndex = 2
 TextLabel.Font = Enum.Font.DenkOne
-TextLabel.Text = "OMEGADEZZ HUB | Muscle Masters"
+TextLabel.Text = "DEVIL_FAHD💀 | Muscle Masters"
 TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
 TextLabel.TextScaled = true
 TextLabel.TextSize = 14.000
@@ -584,4 +584,5 @@ autospinbutton.Activated:Connect(function()
         isapin = false
         succus_3.Size = UDim2.new(0,0,0,0)
     end
+
 end)
